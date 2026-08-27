@@ -1,0 +1,17 @@
+{
+  "name": "quiz-hub-full-working",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "vite": "5.4.10"
+  },
+  "devDependencies": {}
+}d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\_Eng d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Shell_Inst.exe d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Server.dll d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Server.cfg d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Safemode_Inst.exe d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Read_Me_Important.txt d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Pfctoc.dll d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Nfsmw_Icon.ico d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Nfsmw.reg d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\ipcgames.com_main.exe d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\IPCGames.com.jpg d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Filelist.txt d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\dxlibraries.txt d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\D3dx9_26.dll d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Tracks d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Support d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Subtitles d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Sound d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Nis d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Movies d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Memcard d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Languages d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Global d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Frontend d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Credits d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\Cars d:\nfs\ipcgames.com_Need_for_Speed_Most_Wanted\_Rus

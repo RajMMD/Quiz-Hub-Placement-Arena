@@ -1,0 +1,72 @@
+[
+  {
+    "email": "mr6778553@gmail.com",
+    "createdAt": "2026-08-20T04:32:36.033Z",
+    "provider": "email",
+    "lastLogin": "2026-08-22T06:37:22.917Z"
+  },
+  {
+    "email": "google-user@quizhub.local",
+    "createdAt": "2026-08-20T04:34:21.435Z",
+    "provider": "Google",
+    "lastLogin": "2026-08-20T08:48:41.335Z"
+  },
+  {
+    "email": "candidate@placement.com",
+    "fullName": "candidate",
+    "createdAt": "2026-08-20T04:55:08.137Z",
+    "lastLogin": "2026-08-20T07:58:21.225Z",
+    "provider": "email"
+  },
+  {
+    "email": "mohanraj@quizhub.local",
+    "fullName": "Mohan Raj",
+    "createdAt": "2026-08-20T04:30:00.000Z",
+    "lastLogin": "2026-08-20T10:00:00.000Z",
+    "provider": "email"
+  },
+  {
+    "email": "arjun@quizhub.local",
+    "fullName": "Arjun Kumar",
+    "createdAt": "2026-08-19T14:20:00.000Z",
+    "lastLogin": "2026-08-20T08:15:00.000Z",
+    "provider": "Google"
+  },
+  {
+    "email": "priya@quizhub.local",
+    "fullName": "Priya Sharma",
+    "createdAt": "2026-08-18T09:10:00.000Z",
+    "lastLogin": "2026-08-20T09:45:00.000Z",
+    "provider": "LinkedIn"
+  },
+  {
+    "email": "mohan.raj@placement.com",
+    "fullName": "mohan.raj",
+    "createdAt": "2026-08-20T08:33:49.955Z",
+    "lastLogin": "2026-08-20T08:33:49.955Z",
+    "provider": "email"
+  },
+  {
+    "email": "std@gmail.com",
+    "fullName": "std",
+    "createdAt": "2026-08-22T05:37:40.216Z",
+    "lastLogin": "2026-08-27T05:37:10.205Z",
+    "provider": "email",
+    "role": "student"
+  },
+  {
+    "email": "kannan@gmail.com",
+    "fullName": "kannan",
+    "createdAt": "2026-08-22T06:38:21.328Z",
+    "lastLogin": "2026-08-22T06:38:21.328Z",
+    "provider": "email"
+  },
+  {
+    "email": "st6778553@gmail.com",
+    "fullName": "st6778553",
+    "role": "student",
+    "createdAt": "2026-08-25T04:04:24.390Z",
+    "lastLogin": "2026-08-25T04:04:24.394Z",
+    "provider": "email"
+  }
+]
